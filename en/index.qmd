@@ -1,0 +1,135 @@
+---
+title: "One Line, One Map"
+description: "A tutorial by OSGeo Indonesia: unusual maps and everyday tasks with GDAL and OGR from the command line, for raster and vector data."
+toc: false
+---
+
+# One Line, One Map
+
+![Java, drawn by GDAL with seventy lines from west to east. Each line rises with the height of the land, and the highest peaks are volcanoes. [Chapter 9](09-relief-with-profile-lines.ipynb) shows the commands.](../assets/figures/java-profile-lines.png){fig-alt="Java as bright lines on black. The flat land in the north is a set of almost straight blue-green lines. The volcanoes rise from it in violet, orange and pale yellow, one behind the other, and each hides what lies behind it. Faint lines mark the sea." width="100%"}
+
+This tutorial makes maps with **GDAL and OGR from the command line**, for raster and vector data. Each chapter starts
+from a question. Which places lie exactly opposite Indonesia? How does the plate below Java look from the side? Who can
+walk to a safe place before a tsunami arrives? The chapter answers it with one line where GDAL allows it and a few where
+it does not, and then uses the same method for other questions and other data.
+
+The axes of a map do not have to be longitude and latitude. In these chapters they are also depth, clock time, distance
+or positions in the night sky. The pictures are drawn by GDAL itself, from the first map to the printed sheet with title
+and legend in the last chapter.
+
+**Who it is for.** Beginners, and people who already use GDAL and want to do more with it. You need a computer on which
+you can install software and open a terminal. No experience with GDAL, SQL or Python is needed:
+[Chapter 0](00-one-command-one-file.ipynb) starts with one command and one file, and ends with a whole map in one line.
+After that come 166 everyday cases, with rasters, satellite images, netCDF, HDF5, tables, an old map without coordinates,
+and damaged files. Readers who know GDAL can use these cases as a collection, and begin with Chapter 1.
+
+## What this tutorial is, and is not
+
+This is a tutorial about GDAL on the command line. It is not a guide to the science of earthquakes, climate or tsunamis.
+These subjects give the questions, and the chapters follow them only as far as the commands need it.
+
+- **The maps are examples.** They are not for navigation, and not for decisions about safety. The walking times in
+  [Chapter 15](15-tsunami-walking-times.ipynb) rest on assumptions, and the chapter shows how much the result changes with
+  27 combinations of them. If you live in Padang, use the evacuation map and the signs of the city.
+- **The borders are simplified for drawing.** They are not a legal reference.
+- **One line is not always the best way.** Some results need several lines, and the longest queries are in files of
+  their own. [Chapter 16](16-repeating-and-sharing.ipynb#what-gdal-does-not-do) names five common questions for which other
+  programs are better.
+- **The newer `gdal` command may still change.** Its documentation calls it provisional (ledger L2). The lines were tested
+  with GDAL 3.12.3.
+
+**GDAL at the centre, not alone.** GDAL works with several other open-source projects, and most of them are installed
+together with it:
+
+| Software | What it does here |
+|------|------------------|
+| GDAL and OGR | read, change, calculate, draw and write all data. The chapters use 69 commands of the newer `gdal` program and nine of the classic programs, such as `ogr2ogr` and `gdalwarp` (ledger L164) |
+| SQLite and SpatiaLite | answer the SQL queries inside the lines, with 54 spatial functions (ledger L164) |
+| PROJ | calculates the map projections and the coordinate systems |
+| GEOS | calculates with shapes, for example buffers, intersections and simplified borders |
+| Python and Jupyter | run the lines in the notebooks and check the results at the end of each chapter. In a terminal, you do not need them for the lines |
+
+## The workflow
+
+Each box is a kind of data or a result. Each arrow carries the chapters that take this step.
+
+```{mermaid}
+%%{init: {"theme": "neutral"}}%%
+flowchart TB
+  S["Public data<br/>from the web or your disk"] -->|Ch 1 to 4| P["Points<br/>cities, stars,<br/>earthquakes"]
+  S -->|Ch 9 to 13| R["Surfaces<br/>relief, people,<br/>rain, sea"]
+  S -->|Ch 7| A["Areas<br/>districts<br/>without gaps"]
+  S -->|Ch 14| I["Old map and<br/>satellite images"]
+  P -->|Ch 5, 6| L["Paths<br/>storms and buses"]
+  R -->|Ch 9 to 13| V["Lines, shade,<br/>views, and dates<br/>of the rain"]
+  A -->|Ch 8| D["Distances and<br/>nearest areas"]
+  I -->|Ch 14| N["Changes through<br/>the years"]
+  L --->|Ch 17| Z["A complete<br/>map sheet<br/>for printing"]
+  P --->|Ch 17| Z
+  R --->|Ch 17| Z
+  R -->|Ch 15| W["Walking times<br/>to a safe place"]
+  D -->|Ch 15| W
+  W -->|Ch 16| K["One file with<br/>all results,<br/>to share"]
+```
+
+## Chapters
+
+Most examples are from Indonesia, and the questions become more difficult from part to part. First *where*, then *when*,
+then *whose* and *how far*, then *how high* and *how much*. After that come *what has changed*, *what does it mean for
+people*, and how to repeat and share the work. Each chapter continues with a question from the one before, and explains
+this at its beginning.
+
+{{< include _chapters.md >}}
+
+Each chapter opens with "At a glance": what it builds, what it needs, and how long its commands took when they were
+tested. Then comes a warm-up: a few short commands on the data of the chapter, before the long lines. You can also start
+with any chapter, because every chapter has its own data.
+
+## Before you start
+
+- **Software:** one conda environment,
+  [`environment.yml`](https://github.com/osgeoid/gdal-oneliners/blob/main/environment.yml), with GDAL 3.12 from
+  conda-forge. [Chapter 0, section 1](00-one-command-one-file.ipynb#get-gdal-and-a-place-to-work) installs it.
+- **Your shell:** the lines are written to run unchanged in bash, zsh, PowerShell and cmd. Where that is not possible, as
+  with loops, each shell has its own version. [Chapter 1, section 5](01-other-side-of-the-earth.ipynb#one-line-for-every-shell)
+  explains the rules.
+- **Tested on:** Windows 11 with GDAL 3.12.3, in cmd, Windows PowerShell 5.1, PowerShell 7 and Git Bash. For bash and zsh on
+  Linux, only the text of the lines was tested: it reaches the program unchanged. GDAL itself was not run on Linux or macOS
+  yet, and the environment file has not been used for a new installation yet (ledger L164).
+- **Data:** most chapters read public data directly from the web, without an account. The small files of each chapter, and
+  copies of many of the larger ones, are in the folder
+  [`sample-data`](https://github.com/osgeoid/gdal-oneliners/tree/main/sample-data). The same lines also work with files on
+  your own disk. [Chapter 1, section 9](01-other-side-of-the-earth.ipynb#the-same-line-with-your-own-copy) shows how, and
+  lists all downloads for work without a connection.
+- **Space and time:** the commands of each chapter took between less than a minute and six minutes on the author's
+  computer. Chapter 16 downloads about 500 MB, nearly all of it for one section that also has a small copy, Chapter 14
+  about 150 MB, and every other chapter 53 MB or less. Chapter 17 needs the most space, about 1 GB. Use a folder that is
+  not synchronised with a cloud service.
+- **The notebooks:** each chapter is shown with the outputs of the author's run. The "View source" link of each page opens
+  it on GitHub, where you can download it and run it yourself. You can also paste the lines into a terminal. Each chapter
+  ends with a checkpoint that stops with an error if its results are not what the chapter expects.
+
+## Where the numbers come from
+
+Every number in the chapters comes from a cell output in the same chapter or from a row of the
+[sources page](sources.qmd), which says how it was measured or where it was read.
+
+## Bahasa Indonesia
+
+The whole series is also available in [Bahasa Indonesia](../id/index.qmd).
+
+## Repository
+
+Source, issues and history: [github.com/osgeoid/gdal-oneliners](https://github.com/osgeoid/gdal-oneliners).
+Corrections, new chapters and translations are welcome: see
+[how to contribute](https://github.com/osgeoid/gdal-oneliners/blob/main/CONTRIBUTING.md).
+Maintainer: Benny Istanto. Part of the tutorials of [OSGeo Indonesia](https://osgeo.id/).
+
+## Licence and citation
+
+Code under the [Mozilla Public License 2.0](https://github.com/osgeoid/gdal-oneliners/blob/main/LICENSE), text and figures
+under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except the star maps of Chapter 3, which are under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The data keep their own terms, listed in
+[`LICENSE-CONTENT.md`](https://github.com/osgeoid/gdal-oneliners/blob/main/LICENSE-CONTENT.md) and on the
+[sources page](sources.qmd). To cite the tutorial, use the
+[citation file](https://github.com/osgeoid/gdal-oneliners/blob/main/CITATION.cff) of the repository.

@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "name": "bow", "features": [{"type": "Feature", "properties": {"name": "field"}, "geometry": {"type": "Polygon", "coordinates": [[[98.7, 2.5], [98.8, 2.6], [98.8, 2.5], [98.7, 2.6], [98.7, 2.5]]]}}]}

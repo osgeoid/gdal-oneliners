@@ -1,0 +1,139 @@
+---
+title: "Satu Baris, Satu Peta"
+description: "Tutorial dari OSGeo Indonesia: peta yang tidak lazim dan pekerjaan sehari-hari dengan GDAL dan OGR dari baris perintah, untuk data raster dan vektor."
+toc: false
+---
+
+# Satu Baris, Satu Peta
+
+![Jawa, digambar oleh GDAL dengan tujuh puluh garis dari barat ke timur. Setiap garis naik mengikuti ketinggian daratan, dan puncak-puncak tertingginya adalah gunung api. [Bab 9](09-relief-with-profile-lines.ipynb) menunjukkan perintahnya.](../assets/figures/java-profile-lines.png){fig-alt="Jawa sebagai garis-garis terang dengan latar hitam. Lahan datar di utara berupa garis-garis biru kehijauan yang hampir lurus. Gunung-gunung api menjulang darinya dalam warna ungu, jingga, dan kuning pucat, satu di belakang yang lain, dan masing-masing menutupi yang ada di belakangnya. Garis-garis samar menandai laut." width="100%"}
+
+Tutorial ini membuat peta dengan **GDAL dan OGR dari baris perintah**, untuk data raster dan vektor. Setiap bab dimulai
+dengan sebuah pertanyaan. Tempat mana yang tepat berseberangan dengan Indonesia? Seperti apa lempeng di bawah Jawa jika
+dilihat dari samping? Siapa yang dapat berjalan ke tempat aman sebelum tsunami tiba? Bab itu menjawabnya dengan satu baris
+jika GDAL memungkinkan dan beberapa baris jika tidak, lalu memakai cara yang sama untuk pertanyaan dan data lain.
+
+Sumbu sebuah peta tidak harus bujur dan lintang. Dalam bab-bab ini, sumbunya juga dapat berupa kedalaman, jam, jarak, atau
+posisi di langit malam. Gambar-gambarnya dibuat oleh GDAL sendiri, dari peta pertama sampai lembar cetak dengan judul dan
+legenda di bab terakhir.
+
+**Untuk siapa.** Pemula, dan orang yang sudah memakai GDAL dan ingin memakainya untuk lebih banyak hal. Anda memerlukan
+komputer tempat Anda dapat memasang perangkat lunak dan membuka terminal. Pengalaman dengan GDAL, SQL, atau Python tidak
+diperlukan: [Bab 0](00-one-command-one-file.ipynb) dimulai dengan satu perintah dan satu file, dan berakhir dengan satu peta
+utuh dalam satu baris. Setelah itu ada 166 kasus sehari-hari, dengan raster, citra satelit, netCDF, HDF5, tabel, peta lama
+tanpa koordinat, dan file rusak. Pembaca yang sudah mengenal GDAL dapat memakai kasus-kasus ini sebagai koleksi, dan mulai
+dari Bab 1.
+
+Seluruh bab tersedia dalam bahasa Indonesia. Teksnya diterjemahkan dari edisi bahasa Inggris. Kode dan keluaran sel tetap
+dalam bahasa Inggris, sehingga angka di dalam teks memakai koma desimal dan angka di keluaran sel memakai titik desimal.
+
+## Cakupan dan batasan tutorial ini
+
+Ini adalah tutorial tentang GDAL di baris perintah, bukan panduan ilmu gempa bumi, iklim, atau tsunami. Bidang-bidang itu
+memberikan pertanyaannya, dan bab-babnya membahasnya hanya sejauh yang diperlukan oleh perintahnya.
+
+- **Petanya hanya contoh.** Peta itu bukan untuk navigasi, dan bukan untuk keputusan tentang keselamatan. Waktu berjalan di
+  [Bab 15](15-tsunami-walking-times.ipynb) didasarkan pada asumsi, dan bab itu menunjukkan seberapa besar hasilnya berubah
+  dengan 27 kombinasi asumsi. Jika Anda tinggal di Padang, pakailah peta evakuasi dan rambu-rambu dari pemerintah kota.
+- **Batas wilayahnya disederhanakan untuk digambar.** Batas itu bukan acuan hukum.
+- **Satu baris tidak selalu merupakan cara terbaik.** Beberapa hasil memerlukan beberapa baris, dan kueri yang paling panjang
+  ada di file tersendiri. [Bab 16](16-repeating-and-sharing.ipynb#yang-tidak-dilakukan-gdal) menyebutkan lima pertanyaan umum
+  yang lebih baik dijawab dengan program lain.
+- **Perintah `gdal` yang lebih baru masih dapat berubah.** Dokumentasinya menyatakan bahwa perintah ini masih bersifat
+  sementara (ledger L2). Baris-barisnya diuji dengan GDAL 3.12.3.
+
+**GDAL sebagai inti, bukan satu-satunya.** GDAL bekerja bersama beberapa proyek sumber terbuka lain, dan sebagian besar di
+antaranya ikut terpasang bersama GDAL:
+
+| Perangkat lunak | Perannya di sini |
+|------|------------------|
+| GDAL dan OGR | membaca, mengubah, menghitung, menggambar, dan menulis semua data. Bab-babnya memakai 69 perintah dari program `gdal` yang lebih baru dan sembilan program klasik, misalnya `ogr2ogr` dan `gdalwarp` (ledger L164) |
+| SQLite dan SpatiaLite | menjawab kueri SQL di dalam barisnya, dengan 54 fungsi spasial (ledger L164) |
+| PROJ | menghitung proyeksi peta dan sistem koordinat |
+| GEOS | menghitung dengan bentuk, misalnya *buffer*, perpotongan, dan batas yang disederhanakan |
+| Python dan Jupyter | menjalankan baris-baris di notebook dan memeriksa hasilnya di akhir setiap bab. Di terminal, Anda tidak memerlukannya untuk menjalankan barisnya |
+
+## Alur kerja
+
+Setiap kotak adalah jenis data atau hasil. Setiap panah memuat nomor bab yang mengerjakan langkah tersebut.
+
+```{mermaid}
+%%{init: {"theme": "neutral"}}%%
+flowchart TB
+  S["Data publik<br/>dari web atau disk Anda"] -->|Bab 1 sampai 4| P["Titik<br/>kota, bintang,<br/>gempa bumi"]
+  S -->|Bab 9 sampai 13| R["Permukaan<br/>relief, penduduk,<br/>hujan, laut"]
+  S -->|Bab 7| A["Wilayah<br/>kabupaten<br/>tanpa celah"]
+  S -->|Bab 14| I["Peta lama dan<br/>citra satelit"]
+  P -->|Bab 5, 6| L["Lintasan<br/>badai dan bus"]
+  R -->|Bab 9 sampai 13| V["Garis, bayangan,<br/>pemandangan, dan<br/>tanggal hujan"]
+  A -->|Bab 8| D["Jarak dan<br/>wilayah terdekat"]
+  I -->|Bab 14| N["Perubahan dari<br/>tahun ke tahun"]
+  L --->|Bab 17| Z["Lembar peta<br/>yang lengkap<br/>untuk dicetak"]
+  P --->|Bab 17| Z
+  R --->|Bab 17| Z
+  R -->|Bab 15| W["Waktu berjalan<br/>ke tempat aman"]
+  D -->|Bab 15| W
+  W -->|Bab 16| K["Satu file berisi<br/>semua hasil,<br/>untuk dibagikan"]
+```
+
+## Bab
+
+Sebagian besar contohnya dari Indonesia, dan pertanyaannya makin sulit dari bagian ke bagian. Mula-mula *di mana*, lalu
+*kapan*, lalu *milik siapa* dan *seberapa jauh*, lalu *setinggi apa* dan *seberapa banyak*. Setelah itu *apa yang berubah*,
+*apa artinya bagi manusia*, dan bagaimana mengulang dan membagikan pekerjaan itu. Setiap bab melanjutkan pertanyaan dari bab
+sebelumnya, dan menjelaskannya di awal.
+
+{{< include _chapters.md >}}
+
+Setiap bab dibuka dengan "Sekilas": apa yang dibangunnya, apa yang diperlukannya, dan berapa lama perintah-perintahnya
+berjalan saat diuji. Setelah itu ada pemanasan: beberapa perintah pendek pada data bab itu, sebelum baris-baris yang panjang.
+Anda juga dapat mulai dari bab mana pun, karena setiap bab memiliki datanya sendiri.
+
+## Sebelum mulai
+
+- **Perangkat lunak:** satu environment conda,
+  [`environment.yml`](https://github.com/osgeoid/gdal-oneliners/blob/main/environment.yml), dengan GDAL 3.12 dari
+  conda-forge. [Bab 0, bagian 1](00-one-command-one-file.ipynb#gdal-dan-tempat-untuk-bekerja) memasangnya.
+- **Shell Anda:** baris-barisnya ditulis agar berjalan tanpa perubahan di bash, zsh, PowerShell, dan cmd. Jika tidak
+  memungkinkan, misalnya untuk perulangan, setiap shell memiliki versinya sendiri.
+  [Bab 1, bagian 5](01-other-side-of-the-earth.ipynb#satu-baris-untuk-semua-shell) menjelaskan aturannya.
+- **Diuji pada:** Windows 11 dengan GDAL 3.12.3, di cmd, Windows PowerShell 5.1, PowerShell 7, dan Git Bash. Untuk bash dan zsh
+  di Linux, hanya teks barisnya yang diuji: teks itu sampai ke programnya tanpa perubahan. GDAL sendiri belum dijalankan di
+  Linux atau macOS, dan file environment-nya belum pernah dipakai untuk pemasangan baru (ledger L164).
+- **Data:** sebagian besar bab membaca data publik langsung dari web, tanpa akun. File-file kecil untuk setiap bab, dan salinan
+  banyak file yang lebih besar, ada di folder
+  [`sample-data`](https://github.com/osgeoid/gdal-oneliners/tree/main/sample-data). Baris yang sama juga berjalan dengan file
+  di disk Anda sendiri. [Bab 1, bagian 9](01-other-side-of-the-earth.ipynb#baris-yang-sama-dengan-salinan-anda-sendiri)
+  menunjukkan caranya, beserta daftar semua unduhan untuk bekerja tanpa koneksi.
+- **Ruang dan waktu:** perintah-perintah setiap bab memerlukan waktu antara kurang dari satu menit dan enam menit di komputer
+  penulis. Bab 16 mengunduh sekitar 500 MB, hampir semuanya untuk satu bagian yang juga memiliki salinan kecil, Bab 14 sekitar
+  150 MB, dan setiap bab lainnya paling banyak 53 MB. Bab 17 memerlukan ruang paling besar, sekitar 1 GB. Pakailah folder yang
+  tidak disinkronkan dengan layanan cloud.
+- **Notebook:** setiap bab ditampilkan bersama keluaran dari eksekusi penulis. Tautan "Lihat sumber" di setiap halaman
+  membukanya di GitHub, tempat Anda dapat mengunduh dan menjalankannya sendiri. Anda juga dapat menempelkan baris-barisnya ke
+  terminal. Setiap bab diakhiri dengan checkpoint yang berhenti dengan galat jika hasilnya tidak sesuai dengan yang diharapkan.
+
+## Asal angka-angka
+
+Setiap angka dalam bab berasal dari keluaran sel di bab yang sama atau dari satu baris di
+[halaman sumber](sources.qmd), yang menyebutkan bagaimana angka itu diukur atau dari mana dibaca.
+
+## English
+
+Seluruh seri juga tersedia dalam [bahasa Inggris](../en/index.qmd).
+
+## Repositori
+
+Kode sumber, isu, dan riwayat: [github.com/osgeoid/gdal-oneliners](https://github.com/osgeoid/gdal-oneliners).
+Koreksi, bab baru, dan terjemahan sangat diterima: lihat
+[cara berkontribusi](https://github.com/osgeoid/gdal-oneliners/blob/main/CONTRIBUTING.id.md).
+Pengelola: Benny Istanto. Bagian dari tutorial [OSGeo Indonesia](https://osgeo.id/).
+
+## Lisensi dan sitasi
+
+Kode berlisensi [Mozilla Public License 2.0](https://github.com/osgeoid/gdal-oneliners/blob/main/LICENSE), teks dan gambar
+berlisensi [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), kecuali peta bintang di Bab 3, yang berlisensi
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Data mengikuti ketentuannya masing-masing, yang tercantum di
+[`LICENSE-CONTENT.md`](https://github.com/osgeoid/gdal-oneliners/blob/main/LICENSE-CONTENT.md) dan di
+[halaman sumber](sources.qmd). Untuk mengutip tutorial ini, gunakan
+[file sitasi](https://github.com/osgeoid/gdal-oneliners/blob/main/CITATION.cff) di repositori.

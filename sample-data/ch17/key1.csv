@@ -1,0 +1,12 @@
+kind,x,y,kt,depth,mag,en,id
+wind,90,-20.95,50,,,tropical storm,badai tropis
+wind,98.5,-20.95,80,,,category 1 and 2,kategori 1 dan 2
+wind,90,-21.95,110,,,category 3 and 4,kategori 3 dan 4
+wind,98.5,-21.95,150,,,category 5,kategori 5
+quake,108.7,-20.95,,35,6.5,to 70 km,hingga 70 km
+quake,108.7,-21.95,,200,6.5,to 300 km,hingga 300 km
+quake,114.9,-20.95,,500,6.5,deeper,lebih dalam
+quake,121.2,-20.95,,35,5,5,5
+quake,121.2,-21.95,,35,6,6,6
+quake,124.2,-20.95,,35,7,7,7
+quake,124.2,-21.95,,35,8,8,8

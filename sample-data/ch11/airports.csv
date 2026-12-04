@@ -1,0 +1,244 @@
+iata,name,town,type,lon,lat
+AAP,Aji Pangeran Tumenggung Pranoto International Airport,Samarinda,medium_airport,117.25013,-0.37448
+AAS,Apalapsili Airport,Apalapsili,small_airport,139.31093,-3.8825
+ABU,AA Bere Tallo (Haliwen) Airport,Atambua,small_airport,124.90328,-9.07484
+AEG,Aek Godang Airport,Padang Sidempuan,medium_airport,99.4305,1.4001
+AGD,Anggi Airport,Anggi-Papua Island,small_airport,133.8737,-1.3858
+AHI,Amahai Airport,Amahai,small_airport,128.92709,-3.34785
+AKQ,Astra Ksetra Airport,Menggala,small_airport,105.23197,-4.61159
+AMQ,Pattimura International Airport,Ambon,large_airport,128.089,-3.71026
+APD,Arung Palakka Airport,Bone,small_airport,120.31044,-4.45958
+ARD,Alor Island - Mali Airport,Kabola,small_airport,124.597,-8.13234
+AXO,Pantar Kabir Airport,Kabir,small_airport,124.21911,-8.24483
+AYW,Ayawasi Airport,Ayawasi,small_airport,132.46408,-1.15978
+BDJ,Syamsudin Noor International Airport,Banjarbaru,large_airport,114.76121,-3.44011
+BDO,Husein Sastranegara International Airport,Bandung,medium_airport,107.576,-6.90063
+BEJ,Kalimarau Airport,Tanjung Redeb - Borneo Island,medium_airport,117.43071,2.14776
+BIK,Frans Kaisiepo Airport,Biak,medium_airport,136.108,-1.19002
+BJK,Benjina Airport,Maikoor Island,small_airport,134.27397,-6.06613
+BJW,Bajawa Soa (Turelelo) Airport,"Soa, Ngada",small_airport,121.05824,-8.70777
+BKS,Fatmawati Soekarno Airport,Bengkulu,medium_airport,102.339,-3.8637
+BMU,Sultan Muhammad Salahuddin Airport,Bima,medium_airport,118.685,-8.53718
+BPN,Sultan Aji Muhammad Sulaiman Sepinggan International Airport,Balikpapan,large_airport,116.89452,-1.26834
+BQR,Maulana Prins Mandapar Airstrip,Kendek,small_airport,123.55413,-1.54884
+BRG,Siau/Sitaro Airport,Balirangen,small_airport,125.4233,2.64859
+BTH,Hang Nadim International Airport,Batam,large_airport,104.119,1.12103
+BTJ,Sultan Iskandar Muda International Airport,Banda Aceh,large_airport,95.41997,5.52509
+BTW,Bersujud Airport,Batu Licin,small_airport,115.995,-3.41241
+BUI,Bokondini Airport,Bokondini,small_airport,138.67744,-3.68455
+BUU,Muara Bungo Airport,Muara Bungo,small_airport,102.18161,-1.54164
+BUW,Betoambari Airport,Bau Bau,small_airport,122.56982,-5.48604
+BWX,Banyuwangi Airport,"Rogojampi, Banyuwangi",small_airport,114.3401,-8.31015
+BXB,Babo Airport,Babo,medium_airport,133.439,-2.53224
+BXD,Bade Airport,Bade,small_airport,139.58333,-7.1759
+BXM,Batom Airport,Batom,small_airport,140.88357,-4.44269
+BXT,LNG Badak Airport,Bontang-Borneo Island,small_airport,117.47656,0.12166
+BXW,Harun Thohir Airport,Bawean,small_airport,112.67889,-5.72363
+CBN,Cakrabhuwana  Airport,Cirebon-Java Island,small_airport,108.53885,-6.757
+CGK,Soekarno-Hatta International Airport,Jakarta,large_airport,106.656,-6.12557
+CJN,Nusawiru Airport,Cijulang,small_airport,108.489,-7.7199
+CPF,Ngloram Airport,Blora,small_airport,111.54529,-7.19552
+CXP,Tunggul Wulung Airport,Cilacap,medium_airport,109.034,-7.64506
+DEX,Nop Goliat Dekai Airport,Dekai,small_airport,139.48201,-4.8557
+DHX,Dhoho International Airport,Kediri,medium_airport,111.94683,-7.74953
+DJB,Sultan Thaha Airport,Jambi,small_airport,103.64506,-1.63868
+DJJ,Dortheys Hiyo Eluay International Airport,Sentani,large_airport,140.51986,-2.57963
+DOB,Rar Gwamar Airport,Dobo-Warmar Island,small_airport,134.20925,-5.77372
+DPS,Denpasar I Gusti Ngurah Rai International Airport,"Kuta, Badung",large_airport,115.16712,-8.74841
+DRH,Dabra Airport,Dabra,small_airport,138.61343,-3.27061
+DTB,Silangit Airport,Siborong-Borong,small_airport,98.9919,2.25973
+DTD,Datadawai Airport,Datadawai-Borneo Island,small_airport,114.52905,0.80703
+DUM,Pinang Kampai Airport,Dumai,medium_airport,101.43349,1.60903
+ELR,Elelim Airport,Elelim,small_airport,139.3845,-3.78592
+ENE,H. Hasan Aroeboesman (Ende) Airport,Ende,small_airport,121.66101,-8.84911
+ENG,Enggano Airport,Enggano,small_airport,102.18955,-5.30562
+EWE,Ewer Asmat Airport,Agats,small_airport,138.07836,-5.49618
+EWI,Enarotali Airport,Enarotali,small_airport,136.37863,-3.92574
+FKQ,Fakfak Airport,Fakfak,medium_airport,132.26701,-2.92051
+FLZ,Dr. Ferdinand Lumban Tobing Airport,Sibolga (Pinangsori),medium_airport,98.88715,1.55713
+FOO,Kornasoren Airport,Nomfor,small_airport,134.87229,-0.93575
+FSH,Syekh Hamzah Fansyuri Airport,Singkil,small_airport,97.96786,2.26961
+GAV,Gag Island Airport,Gag Island,small_airport,129.895,-0.40056
+GEB,Gebe Airport,Gebe Island,small_airport,129.45799,-0.07889
+GHS,Melalan Airport,Melak-Borneo Island,small_airport,115.76,-0.20361
+GLX,Gamarmalamo Airport,Galela,small_airport,127.78619,1.83813
+GNS,Binaka Airport,Gunungsitoli,medium_airport,97.7052,1.16627
+GTO,Jalaluddin Airport,Gorontalo,small_airport,122.85,0.63712
+GXM,Kuala Kurun Airport,Kuala Kurun,small_airport,113.87308,-1.1289
+GYO,Blangkejeren Airport,Kabupaten Gayo Lues,small_airport,97.35968,3.94548
+HLP,Halim Perdanakusuma International Airport,Jakarta,large_airport,106.89032,-6.26699
+HMS,Haji Muhammad Sidik Airport,Muara Teweh,small_airport,114.92881,-1.02581
+IAX,Miangas Airport,Miangas,small_airport,126.5801,5.56042
+ILA,Ilaga Airport,Ilaga,small_airport,137.6225,-3.97648
+IMU,Akimuga Airstrip,"Akimuga, Mimika",small_airport,137.6576,-4.6043
+INX,Inanwatan Airport,Inanwatan,small_airport,132.16006,-2.12745
+IUL,Ilu Airport,Ilu,small_airport,138.2002,-3.7051
+IVD,Nusantara International Airport,Nusantara,medium_airport,116.71193,-1.16053
+JBB,Notohadinegoro Airport,Jember,small_airport,113.69348,-8.24249
+JHN,Jenderal Besar Abdul Haris Nasution Airport,Mandailing,small_airport,99.53409,0.944
+JIO,Jos Orno Imsula Airport,Tiakur,small_airport,127.90967,-8.14068
+JOG,Adisutjipto International Airport,Yogyakarta,medium_airport,110.432,-7.78818
+KAZ,Kuabang Airport,Kao,small_airport,127.89604,1.18861
+KBF,Karubaga Airport,Karubaga,small_airport,138.47902,-3.68461
+KBU,Gusti Syamsir Alam Airport,Stagen,small_airport,116.16381,-3.2948
+KBX,Kambuaya Airport,Kambuaya-Papua Island,small_airport,132.28699,-1.31682
+KCD,Kamur Airport,Kamur,small_airport,138.6372,-6.1851
+KDI,Haluoleo Airport,Kendari,small_airport,122.418,-4.08161
+KEI,Kepi Airport,Kepi,small_airport,139.3324,-6.54297
+KEQ,Kebar Airport,Kebar,small_airport,133.05494,-0.81042
+KJT,Kertajati International Airport,Kertajati,medium_airport,108.16556,-6.64738
+KJX,Kuala Batu Airport,Blangpidie,small_airport,96.79011,3.73575
+KLP,Seruyan Kuala Pembuang Airport,Seruyan,small_airport,112.53652,-3.37606
+KMM,Kimaam Airport,Kimaam,small_airport,138.85178,-7.97789
+KNG,Utarom Airport,Kaimana,medium_airport,133.69512,-3.6446
+KNO,Kualanamu International Airport,Beringin,large_airport,98.87057,3.63785
+KOD,Kotabangun Airport,Kotabangun-Borneo Island,small_airport,116.58334,-0.26667
+KOE,El Tari Airport,Kupang,medium_airport,123.671,-10.1716
+KOX,Kokonao Airport,Kokonao,small_airport,136.43515,-4.71075
+KRC,Departi Parbo Airport,Sungai Penuh,small_airport,101.47025,-2.09404
+KSR,Selayar - Haji Aroeppala Airport,Benteng,small_airport,120.43748,-6.17921
+KTG,Rahadi Osman Airport,Ketapang,medium_airport,109.96347,-1.81716
+KWB,Dewadaru Airport,Karimunjawa,small_airport,110.47838,-5.80091
+KXB,Sangia Nibandera Airport,Kolaka,medium_airport,121.52405,-4.33816
+LAH,Oesman Sadik Airport,Labuha-Halmahera Island,small_airport,127.50539,-0.63376
+LBJ,Komodo Airport,"Labuan Bajo, Manggarai Barat",small_airport,119.88831,-8.48069
+LBW,Yuvai Semaring Airport,Long Bawan,small_airport,115.69009,3.90049
+LHI,Lereh Airport,Lereh-Papua Island,small_airport,139.95282,-3.08005
+LII,Mulia Airport,Mulia-Papua Island,small_airport,137.957,-3.70194
+LKA,Larantuka Gewayentana Airport,Tiwatobi,small_airport,123.002,-8.27442
+LKI,Lasikin Airport,Lubang,small_airport,96.32772,2.41133
+LKM,Bolaang Mongondow Airport,Lolak,small_airport,124.03363,0.88855
+LLJ,Silampari Airport,Lubuk Linggau,small_airport,102.91449,-3.28816
+LLN,Kelila Airport,Kelila,small_airport,138.71012,-3.72897
+LLO,Bua - Palopo Lagaligo Airport,Palopo,small_airport,120.24482,-3.08227
+LMU,Letung Airport,Bukit Padi,small_airport,105.75484,2.96447
+LNU,Robert Atty Bessing,Malinau,small_airport,116.61977,3.57526
+LOP,Lombok International Airport,"Mataram (Pujut, Lombok Tengah)",large_airport,116.27817,-8.75996
+LPU,Long Apung Airport,Long Apung-Borneo Island,small_airport,114.96993,1.70693
+LSR,Alas Leuser Airport,Kutacane,medium_airport,97.86373,3.39146
+LSW,Malikus Saleh Airport,Lhok Seumawe-Sumatra Island,small_airport,96.9503,5.22668
+LSX,Lhok Sukon Airport,Lhok Sukon-Sumatra Island,medium_airport,97.2592,5.06951
+LUV,Karel Sadsuitubun Airport,Langgur,medium_airport,132.75944,-5.76028
+LUW,Syukuran Aminuddin Amir Airport,Luwok,medium_airport,122.77393,-1.03589
+LWE,Wonopito Airport,Lewoleba,small_airport,123.43855,-8.36181
+LYK,Lunyuk Airport,Lunyuk,small_airport,117.21602,-8.98993
+MAL,"Mangole Airport, Falabisahaya",Mangole Island,small_airport,125.48225,-1.78225
+MDC,Sam Ratulangi International Airport,Manado,large_airport,124.92625,1.54859
+MDP,Mindiptana Airport,Mindiptana-Papua Island,small_airport,140.70946,-5.87693
+MEQ,Cut Nyak Dhien Airport,Kuala Pesisir,medium_airport,96.25331,4.041
+MES,Soewondo Air Force Base,Medan,medium_airport,98.67227,3.55843
+MJU,Tampa Padang Airport,Mamuju,small_airport,119.02505,-2.59002
+MKQ,Mopah International Airport,Merauke,medium_airport,140.41969,-8.5239
+MKW,Rendani Airport,Manokwari,medium_airport,134.049,-0.89183
+MLG,Abdul Rachman Saleh Airport,Malang,medium_airport,112.71423,-7.9291
+MNA,Melangguane Airport,Karakelong Island,small_airport,126.67319,4.01033
+MOF,Frans Xavier Seda Airport,Waioti,small_airport,122.23813,-8.63951
+MOH,Maleo Airport,Morowali,small_airport,121.66288,-2.20114
+MPC,Muko Muko Airport,Muko Muko,small_airport,101.08765,-2.54106
+MSI,Masalembo Airport,Masalembo Island,small_airport,114.433,-5.58333
+MWK,Matak Airport,Palmatak,small_airport,106.258,3.34812
+MWS,Indonesia Morowali Industrial Park (IMIP) Airport,Morowali,small_airport,122.14138,-2.79932
+MXB,Andi Jemma Airport,Masamba,small_airport,120.32434,-2.55803
+NAF,Banaina Airport,Banaina-Borneo Island,small_airport,117.126,2.72305
+NAH,Naha Airport,"Tabukan Utara, Sangihe Islands",medium_airport,125.52716,3.68478
+NAM,Namniwel Airport,Namniwel,medium_airport,126.97647,-3.14316
+NBX,Douw Aturure Airport,Nabire,medium_airport,135.39307,-3.39797
+NDA,Bandanaira Airport,Bandanaira,small_airport,129.9054,-4.5214
+NKD,Sinak Airport,Sinak,small_airport,137.83921,-3.82225
+NNX,Nunukan Airport,Nunukan-Nunukan Island,small_airport,117.66955,4.134
+NPO,Nanga Pinoh Airport,Nanga Pinoh-Borneo Island,medium_airport,111.74616,-0.34864
+NRE,Namrole Airport,Namrole,small_airport,126.7009,-3.85522
+NTI,Stenkol Airport,Bintuni,small_airport,133.51598,-2.10257
+NTX,Ranai Airport,Ranai-Natuna Besar Island,medium_airport,108.388,3.90871
+OBD,Obano Airport,Obano,small_airport,136.2306,-3.9106
+OJU,Tanjung Api Airport,Tojo Una-Una,small_airport,121.62862,-0.86544
+OKL,Oksibil Airport,Oksibil,medium_airport,140.6277,-4.9071
+OKQ,Okaba Airport,Okaba,small_airport,139.7233,-8.0946
+ONI,Moanamani Airport,Moanamani,small_airport,136.0377,-4.00659
+OTI,Pitu Airport,Gotalalamo-Morotai Island,medium_airport,128.325,2.04599
+PCB,Pondok Cabe Air Base,Jakarta,small_airport,106.765,-6.33696
+PDG,Minangkabau International Airport,Padang (Katapiang),large_airport,100.28038,-0.78596
+PDO,Pendopo Airport,Talang Gudang-Sumatra Island,medium_airport,103.88,-3.28607
+PGK,Depati Amir Airport,Pangkal Pinang,medium_airport,106.139,-2.1622
+PGQ,Buli Airport,Pekaulang,small_airport,128.38212,0.91714
+PKN,Iskandar Airport,Pangkalanbun,small_airport,111.673,-2.7052
+PKU,Sultan Syarif Kasim II International Airport / Roesmin Nurjadin AFB,Pekanbaru,medium_airport,101.44432,0.45865
+PKY,Tjilik Riwut Airport,Palangkaraya,medium_airport,113.94339,-2.22715
+PLM,Sultan Mahmud Badaruddin II Airport,Palembang,medium_airport,104.69815,-2.89765
+PLW,Mutiara - SIS Al-Jufrie Airport,Palu,medium_airport,119.90865,-0.91646
+PNK,Supadio International Airport,Pontianak,large_airport,109.40449,-0.15226
+PPJ,Pulau Panjang Airport,Jakarta,small_airport,106.5625,-5.64444
+PPR,Tuanku Tambusai Airport,Pasir Pengarayan,small_airport,100.37015,0.84543
+PSJ,Kasiguncu Airport,Poso-Celebes Island,medium_airport,120.65924,-1.41412
+PSU,Pangsuma Airport,Putussibau-Borneo Island,medium_airport,112.94022,0.83458
+PWL,Jenderal Besar Soedirman Airport,Purwokerto-Java Island,small_airport,109.41412,-7.46124
+PXA,Atung Bungsu Airport,Bentayan,small_airport,103.37917,-4.0225
+RAQ,Sugimanuru Airport,Raha,small_airport,122.56635,-4.7633
+RDE,Merdey Airport,Merdei-Papua Island,small_airport,133.29587,-1.59115
+RGT,Japura Airport,Rengat-Sumatra Island,medium_airport,102.335,-0.35281
+RJM,Marinda Airport,Waisai,small_airport,130.77354,-0.42497
+RKI,Mentawai Airport,Sipura Island,small_airport,99.7044,-2.1001
+RSK,Abresso Airport,Ransiki-Papua Island,small_airport,134.1925,-1.49667
+RTG,Frans Sales Lega Airport,"Satar Tacik, Manggarai",small_airport,120.47818,-8.59617
+RTI,David Constantijn Saudale Airport,Ba'a - Rote Island,small_airport,123.07605,-10.76583
+RTO,Budiarto Airport,Tangerang-Java Island,small_airport,106.57,-6.29317
+RTU,Maratua Airport,Maratua,small_airport,118.59936,2.19759
+RUF,Yuruf Airport [UNUSABLE],Amgotro,small_airport,140.95369,-3.62892
+SAU,Sabu-Tardanu Airport,Sabu-Sawu Island,small_airport,121.8482,-10.4924
+SBG,Maimun Saleh Airport,Sabang,small_airport,95.33967,5.87467
+SEH,Senggeh Airport,Senggeh,small_airport,140.77808,-3.44245
+SEQ,Sungai Pakning Bengkalis Airport,Bengkalis-Sumatra Island,small_airport,102.14,1.37
+SGQ,Sangkimah Airport,Sanggata,small_airport,117.54283,0.38442
+SIQ,Dabo Airport,Pasirkuning-Singkep Island,small_airport,104.5795,-0.47961
+SIW,Sibisa Airport,Parapat-Sumatra Island,small_airport,98.96238,2.60197
+SKJ,Singkawang Airport,Singkawang,small_airport,108.9604,0.78994
+SMQ,Sampit (H.Asan) Airport,Sampit,small_airport,112.97499,-2.4992
+SOC,Adisoemarmo International Airport,Surakarta,large_airport,110.75749,-7.51604
+SOQ,Domine Eduard Osok Airport,Sorong,medium_airport,131.287,-0.894
+SQG,Tebelian Airport,Sintang,medium_airport,111.45805,-0.04521
+SQN,Emalamo Airport,Sanana,small_airport,125.96584,-2.10042
+SQR,Soroako Airport,Soroako,small_airport,121.3561,-2.53058
+SRG,Jenderal Ahmad Yani Airport,Semarang,large_airport,110.37324,-6.97073
+SUB,Juanda International Airport,Surabaya,large_airport,112.787,-7.37983
+SUP,Trunojoyo Airport,Sumenep,small_airport,113.8877,-7.02239
+SWQ,Sultan Muhammad Kaharuddin III Airport,Sumbawa Besar,small_airport,117.412,-8.48904
+SXK,Mathilda Batlayeri Airport,Saumlaki-Yamdena Island,small_airport,131.33707,-7.84835
+TAX,Taliabu Island Airport,Tikong-Taliabu Island,small_airport,124.559,-1.64263
+TBM,Tumbang Samba Airport,Tumbang Samba-Borneo Island,small_airport,113.08098,-1.46902
+TBX,Tambelan Airport,Tambelan,small_airport,107.56466,0.97992
+TFY,Muhammad Taufiq Kiemas Airport,Krui,small_airport,103.9365,-5.21156
+TIM,Mozes Kilangin Airport,Timika,medium_airport,136.88739,-4.52978
+TJB,Raja Haji Abdullah Airport,Tanjung Balai-Karinmunbesar Island,small_airport,103.39152,1.05287
+TJG,Warukin Airport,Tanta-Tabalong,medium_airport,115.436,-2.21656
+TJQ,H A S Hanandjoeddin International Airport,Tanjung Pandan,small_airport,107.75454,-2.74411
+TJS,Tanjung Harapan Airport,Tanjung Selor-Borneo Island,small_airport,117.37458,2.83814
+TKG,Radin Inten II International Airport,Bandar Lampung,medium_airport,105.18253,-5.2468
+TLI,Sultan Bantilan Airport,Toli Toli-Celebes Island,small_airport,120.79366,1.12343
+TMC,Tambolaka Airport,Radamata,small_airport,119.24256,-9.40922
+TMH,Tanah Merah Airport,Tanah Merah,medium_airport,140.30352,-6.09669
+TMY,Tiom Airport,Tiom-Papua Island,small_airport,138.4555,-3.9256
+TNB,Tanah Grogot Airport,Tanah Grogot,small_airport,116.25681,-1.88554
+TNJ,Raja Haji Fisabilillah International Airport,Tanjung Pinang-Bintan Island,medium_airport,104.53341,0.92397
+TPK,Teuku Cut Ali Airport,Tapaktuan,small_airport,97.2883,3.16904
+TQQ,Maranggo Airport,Waha-Tomea Island,small_airport,123.91867,-5.76642
+TRK,Juwata International Airport / Suharnoko Harbani AFB,Tarakan,medium_airport,117.56417,3.32515
+TRT,Toraja Airport,Toraja,medium_airport,119.9191,-3.18436
+TSY,Wiriadinata Airport,"Cibeureum, Tasikmalaya-Java Island",small_airport,108.247,-7.34797
+TTE,Sultan Babullah Airport,Ternate,medium_airport,127.38161,0.83101
+TTR,Pongtiku Airport,Makale,small_airport,119.822,-3.04474
+TXE,Rembele Airport,Takengon,medium_airport,96.85194,4.72113
+TXM,Teminabuan Airport,Atinjoe,small_airport,132.02114,-1.44545
+UGU,Bilorai Airport,Bilogai,medium_airport,137.03118,-3.7395
+UOL,Buol - Pogogul Airport,Buol,small_airport,121.41336,1.10232
+UPG,Sultan Hasanuddin International Airport,Makassar,large_airport,119.5537,-5.07554
+WBA,Wahai Airport,Wahai,small_airport,129.484,-2.8114
+WDB,Weda Bay Airport,Weda,small_airport,127.94824,0.46794
+WET,Deiyai / Waghete Baru Airport,Tigi,small_airport,136.28171,-4.05916
+WGP,Umbu Mehang Kunda Airport,Waingapu-Sumba Island,small_airport,120.302,-9.66922
+WMX,Wamena Airport,Wamena,medium_airport,138.95242,-4.09732
+WNI,Matahora Airport,Wangi-wangi Island,medium_airport,123.63623,-5.29212
+WSR,Wasior Airport,Wasior,small_airport,134.5059,-2.72043
+YIA,Yogyakarta International Airport,Yogyakarta,large_airport,110.05726,-7.90534
+ZEG,Senggo Airport,Senggo-Papua Island,small_airport,139.35041,-5.69067
+ZRI,Stevanus Rumbewas Airport,Serui,medium_airport,136.0624,-1.82842
+ZRM,Mararena Sarmi Airport,Sarmi,small_airport,138.75328,-1.87308

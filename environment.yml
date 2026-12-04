@@ -1,0 +1,16 @@
+# Environment for running the chapters. Create it with:  conda env create -f environment.yml
+# The lines were tested with these GDAL packages in a larger environment on Windows 11; this file itself has not
+# been used to create an environment yet.
+name: gdal-oneliners
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - gdal=3.12.3
+  - libgdal-netcdf
+  - libgdal-hdf5
+  - pyyaml
+  - jupyterlab
+  - ipykernel
+  - nbformat
+  - nbclient

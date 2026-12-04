@@ -1,0 +1,218 @@
+# The one file that describes the tutorial: its title and its chapters, in reading order.
+# tools/prepare.py reads it before every render and builds the navigation, the chapter tables on the
+# two home pages and a placeholder page for every chapter missing in one language.
+#
+# A chapter is en/<slug>.ipynb or en/<slug>.qmd, and the same in id/. It can exist in both languages or
+# in only one of them. Give a title in each language you have (or plan to have); a missing title falls
+# back to the other language.
+#
+# source: the language a chapter is written in first. The other version is its translation, and
+# tools/translations.py checks whether that translation is still up to date. Default: source-language.
+
+title:
+  en: "One Line, One Map"
+  id: "Satu Baris, Satu Peta"
+
+source-language: en
+
+chapters:
+
+  - slug: 00-one-command-one-file
+    part:
+      title:
+        en: "Introduction and examples"
+        id: "Pengantar dan contoh"
+      question:
+        en: "How do I ...?"
+        id: "Bagaimana caranya ...?"
+    title:
+      en: "One command, one file"
+      id: "Satu perintah, satu file"
+    summary:
+      en: "For beginners: an introduction that goes from one command to a map of Lake Toba in one line, and then 166 everyday cases, from tables and satellite images to an old map without coordinates and damaged files"
+      id: "Untuk pemula: pengantar dari satu perintah sampai peta Danau Toba dalam satu baris, lalu 166 kasus sehari-hari, dari tabel dan citra satelit sampai peta lama tanpa koordinat dan file rusak"
+
+  - slug: 01-other-side-of-the-earth
+    part:
+      title:
+        en: "I. Places"
+        id: "I. Tempat"
+      question:
+        en: "Where?"
+        id: "Di mana?"
+    title:
+      en: "The other side of the Earth"
+      id: "Sisi lain Bumi"
+    summary:
+      en: "Which places lie exactly opposite Indonesia, and how large Indonesia is compared with Europe; the parts of a one-line command, and its quotes in every shell"
+      id: "Tempat mana yang tepat berseberangan dengan Indonesia, dan sebesar apa Indonesia dibandingkan dengan Eropa; bagian-bagian perintah satu baris, dan tanda kutipnya di setiap shell"
+
+  - slug: 02-choosing-a-map-projection
+    title:
+      en: "Choosing a map projection"
+      id: "Memilih proyeksi peta"
+    summary:
+      en: "How projections change the sizes and shapes on a map of the world, shown with ten projections, and a test of which one fits Indonesia"
+      id: "Bagaimana proyeksi mengubah ukuran dan bentuk pada peta dunia, ditunjukkan dengan sepuluh proyeksi, dan uji proyeksi mana yang cocok untuk Indonesia"
+
+  - slug: 03-maps-of-the-night-sky
+    title:
+      en: "Maps of the night sky"
+      id: "Peta langit malam"
+    summary:
+      en: "A star catalogue as a point layer: a map of the sky over any place at any minute, drawn by GDAL"
+      id: "Katalog bintang sebagai layer titik: peta langit di atas tempat mana pun pada menit mana pun, digambar oleh GDAL"
+
+  - slug: 04-earthquakes-by-depth
+    title:
+      en: "Earthquakes by depth"
+      id: "Gempa bumi menurut kedalaman"
+    summary:
+      en: "Earthquake data from the web, with depth, distance or time on the axes, so that the plate below Java becomes visible"
+      id: "Data gempa dari web, dengan kedalaman, jarak, atau waktu pada sumbunya, sehingga lempeng di bawah Jawa terlihat"
+
+  - slug: 05-storm-tracks-from-points
+    part:
+      title:
+        en: "II. Paths"
+        id: "II. Lintasan"
+      question:
+        en: "When, and where next?"
+        id: "Kapan, dan ke mana berikutnya?"
+    title:
+      en: "Storm tracks from points"
+      id: "Lintasan badai dari titik"
+    summary:
+      en: "The positions of cyclones joined into tracks, cut at the date line, and counted in a map of passages"
+      id: "Titik posisi siklon disambung menjadi lintasan, dipotong di garis tanggal, lalu dihitung dalam peta jumlah lintasan"
+
+  - slug: 06-graphs-and-maps-from-a-timetable
+    title:
+      en: "Graphs and maps from a bus timetable"
+      id: "Grafik dan peta dari jadwal bus"
+    summary:
+      en: "The buses of Jakarta in graphs of time and distance, in a map of all positions at one minute, and as trips with time as height"
+      id: "Bus Jakarta dalam grafik waktu dan jarak, dalam peta semua posisi pada satu menit, dan sebagai perjalanan dengan waktu sebagai ketinggian"
+
+  - slug: 07-simplifying-borders
+    part:
+      title:
+        en: "III. Areas"
+        id: "III. Wilayah"
+      question:
+        en: "Whose is it, and how far?"
+        id: "Milik siapa, dan seberapa jauh?"
+    title:
+      en: "Simplifying borders without gaps"
+      id: "Menyederhanakan batas tanpa celah"
+    summary:
+      en: "The districts of Indonesia: how simplifying makes gaps between them, how to repair the gaps, how to colour neighbours differently, and how to draw lines around the coast"
+      id: "Kabupaten dan kota Indonesia: bagaimana penyederhanaan menimbulkan celah di antaranya, cara memperbaiki celah, cara mewarnai tetangga dengan warna berbeda, dan cara menggambar garis di sekeliling pantai"
+
+  - slug: 08-most-inland-place
+    title:
+      en: "The most inland place"
+      id: "Tempat terjauh dari laut"
+    summary:
+      en: "Distances as a raster and nearest areas as polygons: the point of Borneo farthest from the coast, the point of the ocean farthest from land, and the nearest airport for every place"
+      id: "Jarak sebagai raster dan wilayah terdekat sebagai poligon: titik di Kalimantan yang terjauh dari pantai, titik di samudra yang terjauh dari daratan, dan bandara terdekat untuk setiap tempat"
+
+  - slug: 09-relief-with-profile-lines
+    part:
+      title:
+        en: "IV. Surfaces"
+        id: "IV. Permukaan"
+      question:
+        en: "How high, which way, and how much?"
+        id: "Setinggi apa, ke arah mana, dan seberapa banyak?"
+    title:
+      en: "Relief drawn with profile lines"
+      id: "Relief dengan garis profil"
+    summary:
+      en: "A raster as a table: the mountains of Java drawn only with lines, the same drawing for the population, and the slopes of a volcano in a rectangular picture"
+      id: "Raster sebagai tabel: pegunungan Jawa yang digambar hanya dengan garis, gambar yang sama untuk jumlah penduduk, dan lereng gunung api dalam gambar persegi panjang"
+
+  - slug: 10-contour-lines-with-light-and-shade
+    title:
+      en: "Contour lines with light and shade"
+      id: "Garis kontur dengan terang dan bayangan"
+    summary:
+      en: "Contour lines with a width and tone that depend on their direction, short lines in the direction of the slope, summits and hollows found from contour lines, and contour lines of population"
+      id: "Garis kontur dengan lebar dan warna yang bergantung pada arahnya, garis pendek searah lereng, puncak dan cekungan yang ditemukan dari garis kontur, dan garis kontur jumlah penduduk"
+
+  - slug: 11-terrain-commands-for-other-data
+    title:
+      en: "Terrain commands for other data"
+      id: "Perintah medan untuk data lain"
+    summary:
+      en: "The commands for mountains used on other data: the brightness of a batik, the distance to the sea, the distance to airports, rain, and the temperature of the sea south of Java"
+      id: "Perintah untuk gunung dipakai pada data lain: kecerahan sebuah batik, jarak ke laut, jarak ke bandara, curah hujan, dan suhu laut di selatan Jawa"
+
+  - slug: 12-visible-from-a-summit
+    title:
+      en: "What is visible from a summit"
+      id: "Apa yang terlihat dari puncak"
+    summary:
+      en: "The area visible from Mount Agung as a map and as a panorama, the shadow of a volcano in the morning, and the smallest number of fires for a signal from Banten to Sumbawa"
+      id: "Wilayah yang terlihat dari Gunung Agung sebagai peta dan sebagai panorama, bayangan gunung api di pagi hari, dan jumlah api paling sedikit untuk mengirim sinyal dari Banten ke Sumbawa"
+
+  - slug: 13-when-the-rain-peaks
+    title:
+      en: "When the rain peaks"
+      id: "Kapan hujan memuncak"
+    summary:
+      en: "Circular diagrams of the rain through the year for thirteen cities, the mean date of the rain in every place, places with one or two rainy seasons, and the beginning of the rainy season from Java to Timor"
+      id: "Diagram melingkar curah hujan sepanjang tahun untuk tiga belas kota, tanggal rata-rata hujan di setiap tempat, tempat dengan satu atau dua musim hujan, dan awal musim hujan dari Jawa sampai Timor"
+
+  - slug: 14-old-map-and-satellite-images
+    part:
+      title:
+        en: "V. Then and now"
+        id: "V. Dulu dan kini"
+      question:
+        en: "What has changed?"
+        id: "Apa yang berubah?"
+    title:
+      en: "An old map and satellite images compared"
+      id: "Membandingkan peta lama dan citra satelit"
+    summary:
+      en: "An old Army map of Lake Toba gets coordinates and is compared with satellite images: an image without clouds from nine days, the years in which trees were cut, and a canal that was made wider"
+      id: "Sebuah peta militer lama Danau Toba diberi koordinat dan dibandingkan dengan citra satelit: citra tanpa awan dari sembilan hari, tahun penebangan pohon, dan kanal yang dilebarkan"
+
+  - slug: 15-tsunami-walking-times
+    part:
+      title:
+        en: "VI. Decisions"
+        id: "VI. Keputusan"
+      question:
+        en: "What does it mean for people?"
+        id: "Apa artinya bagi manusia?"
+    title:
+      en: "Walking times to safety in a tsunami"
+      id: "Waktu berjalan ke tempat aman saat tsunami"
+    summary:
+      en: "Walking times to a safe place in Padang, for a tsunami. The same calculation with 27 combinations of assumptions, the best places for new shelters, and one table with the results"
+      id: "Waktu berjalan kaki ke tempat aman di Padang, untuk tsunami. Perhitungan yang sama dengan 27 kombinasi asumsi, tempat terbaik untuk selter baru, dan satu tabel berisi hasilnya"
+
+  - slug: 16-repeating-and-sharing
+    part:
+      title:
+        en: "VII. Repeating and sharing"
+        id: "VII. Mengulang dan membagikan"
+      question:
+        en: "How can the work be repeated and shared?"
+        id: "Bagaimana pekerjaan ini diulang dan dibagikan?"
+    title:
+      en: "Repeating and sharing the work"
+      id: "Mengulang dan membagikan pekerjaan"
+    summary:
+      en: "A map of the earthquakes of the last 30 days that always uses new data, all of Indonesia in a file of 260 kB, a line that writes 101 other lines, a thousand files without a loop, and a package of results with a test of its contents"
+      id: "Peta gempa 30 hari terakhir yang selalu memakai data baru, seluruh Indonesia dalam file 260 kB, satu baris yang menulis 101 baris lain, seribu file tanpa perulangan, dan paket hasil beserta pengujian isinya"
+
+  - slug: 17-complete-map-sheet
+    title:
+      en: "A complete map sheet"
+      id: "Lembar peta yang lengkap"
+    summary:
+      en: "Data from the whole tutorial on one map sheet, with title, legend, coordinates and notes, all drawn by GDAL alone"
+      id: "Data dari seluruh tutorial pada satu lembar peta, lengkap dengan judul, legenda, koordinat, dan catatan, semuanya digambar hanya dengan GDAL"

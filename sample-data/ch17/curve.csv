@@ -1,0 +1,24 @@
+en,id,size,gap,v,x1,y1,x2,y2,x3,y3
+INDIAN OCEAN,SAMUDRA HINDIA,1.35,0.5,20,91.5,-7.2,97.5,-13,107.5,-14.6
+PACIFIC OCEAN,SAMUDRA PASIFIK,1.35,0.5,20,128.2,10.8,136,8.4,143.8,3
+South China Sea,Laut Tiongkok Selatan,0.85,0.15,20,109.6,7.6,112.6,11,118,13
+Andaman Sea,Laut Andaman,0.75,0.12,20,94.7,13.2,95.2,10,96.6,6.6
+North Natuna Sea,Laut Natuna Utara,0.56,0.08,21,104.3,5.0,106.6,6.1,109.1,6.1
+Natuna Sea,Laut Natuna,0.62,0.12,21,105.0,1.9,106.9,2.5,108.8,2.2
+Java Sea,Laut Jawa,0.85,0.25,21,107.4,-4.7,111.2,-5.4,115,-5.1
+Celebes Sea,Laut Sulawesi,0.8,0.15,20,119.2,3,122,4.2,124.7,3.4
+Sulu Sea,Laut Sulu,0.7,0.12,20,118.6,7.2,120.2,8.6,122.2,8.8
+Banda Sea,Laut Banda,0.85,0.25,20,124.5,-5,127.6,-5.8,130.8,-4.8
+Arafura Sea,Laut Arafura,0.85,0.25,21,131.3,-9.7,135,-8.9,138.9,-9.3
+Timor Sea,Laut Timor,0.75,0.2,21,124.3,-12.6,127,-11.4,130,-10.9
+Makassar Strait,Selat Makassar,0.42,0.04,20,118.15,-2.7,118.55,-0.9,119.5,0.95
+Flores Sea,Laut Flores,0.5,0.1,20,118.6,-7.45,120.7,-7.65,122.8,-7.4
+Molucca Sea,Laut Maluku,0.5,0.06,20,125.8,-1.1,126.1,0.7,126.7,2.6
+Strait of Malacca,Selat Malaka,0.45,0.05,21,97.2,5.5,99.8,3.75,102.6,1.6
+Gulf of Thailand,Teluk Thailand,0.6,0.1,21,100.3,12,101.3,9.4,104,7.2
+Gulf of Carpentaria,Teluk Carpentaria,0.46,0.04,21,136.9,-14.4,139.2,-13.5,141.6,-14.5
+SUMATRA,SUMATRA,0.75,0.45,22,97.6,2.9,101.2,-0.6,104.9,-4.6
+BORNEO,KALIMANTAN,0.9,0.6,22,110.6,-1.2,113.8,0.4,117,3
+JAVA,JAWA,0.5,0.35,22,106.9,-6.95,109.6,-7.3,112.3,-7.55
+NEW GUINEA,PAPUA,0.75,0.45,22,134.6,-3.5,139,-4.8,143.8,-6.9
+AUSTRALIA,AUSTRALIA,0.8,0.6,22,125.6,-17,131,-15.9,136.4,-16.9

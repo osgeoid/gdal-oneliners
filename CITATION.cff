@@ -1,0 +1,13 @@
+# How to cite this tutorial. GitHub shows a "Cite this repository" button from this file.
+# Add a DOI once there is one (e.g. Zenodo).
+cff-version: 1.2.0
+message: "If you use this tutorial, please cite it as below."
+type: software
+title: "One Line, One Map"
+authors:
+  - name: "OSGeo Indonesia"
+repository-code: "https://github.com/osgeoid/gdal-oneliners"
+url: "https://osgeo.id/gdal-oneliners/"
+license:
+  - MPL-2.0
+  - CC-BY-4.0

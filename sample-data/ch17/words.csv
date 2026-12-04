@@ -1,0 +1,20 @@
+sheet,font,size,x,y,anchor,v,halo,en,id
+1,title,2.1,90,16.35,0.0,9,0,Between the storms,Di antara badai
+1,text,0.8,90,14.95,0.0,8,0,Tropical cyclones 1980 to 2023 and earthquakes 1990 to 2025 around Indonesia,Siklon tropis 1980 sampai 2023 dan gempa bumi 1990 sampai 2025 di sekitar Indonesia
+1,bold,0.7,90,-19.95,0.0,9,0,Cyclone wind,Angin siklon
+1,bold,0.7,108.7,-19.95,0.0,9,0,Earthquake depth,Kedalaman gempa
+1,bold,0.7,121.2,-19.95,0.0,9,0,Magnitude,Magnitudo
+1,text,0.6,145,-21.1,1.0,8,0,"1,000 km at the equator",1.000 km di khatulistiwa
+1,text,0.5,90,-23.0,0.0,7,0,"Data: IBTrACS v04r01 and ETOPO 2022 (NOAA), ANSS Comprehensive Earthquake Catalog (USGS), Natural Earth. Drawn with GDAL alone.","Data: IBTrACS v04r01 dan ETOPO 2022 (NOAA), ANSS Comprehensive Earthquake Catalog (USGS), Natural Earth. Digambar hanya dengan GDAL."
+1,text,0.62,90.8,-2.0,0.0,9,1,26 December 2004:,26 Desember 2004:
+1,text,0.62,90.8,-2.85,0.0,9,1,magnitude 9.1,"magnitudo 9,1"
+1,text,0.62,106.2,3.4,0.0,9,1,"December 2001: Vamei,","Desember 2001: Vamei,"
+1,text,0.62,106.2,2.55,0.0,9,1,1.5° from the equator,"1,5° dari khatulistiwa"
+1,text,0.62,107.4,-3.55,0.0,9,1,Down to 650 km,Hingga 650 km
+1,text,0.62,107.4,-4.4,0.0,9,1,below the Java Sea,di bawah Laut Jawa
+1,text,0.62,131.2,3.4,0.0,9,1,"Close to the equator,","Di dekat khatulistiwa,"
+1,text,0.62,131.2,2.55,0.0,9,1,cyclones hardly form,siklon jarang terbentuk
+2,title,2.1,90,16.35,0.0,9,0,Seas between islands,Laut di antara pulau
+2,text,0.8,90,14.95,0.0,8,0,"The sea floor around Indonesia, cut like layers of paper","Dasar laut di sekitar Indonesia, seperti lapisan kertas"
+2,text,0.6,145,-21.1,1.0,8,0,"1,000 km at the equator",1.000 km di khatulistiwa
+2,text,0.5,90,-23.0,0.0,7,0,Data: ETOPO 2022 (NOAA). Depths are generalised and not for navigation. Drawn with GDAL alone.,Data: ETOPO 2022 (NOAA). Kedalaman disederhanakan dan bukan untuk navigasi. Digambar hanya dengan GDAL.
