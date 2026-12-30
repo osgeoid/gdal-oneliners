@@ -40,7 +40,7 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 ## Who it is for
 
 Beginners, and people who already use GDAL and want to do more with it. No experience with GDAL, SQL or Python is needed:
-Chapter 0 starts with one command and one file. It also holds 166 everyday cases, which readers who know GDAL can use as a
+Chapter 0 starts with one command and one file. It also holds 172 everyday cases, which readers who know GDAL can use as a
 collection. Each chapter continues with a question from the one before, but has its own data, so you can start with any of
 them.
 

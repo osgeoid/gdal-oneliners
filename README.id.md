@@ -40,7 +40,7 @@ English: [README.md](README.md).
 ## Untuk siapa
 
 Pemula, dan orang yang sudah memakai GDAL dan ingin memakainya untuk lebih banyak hal. Pengalaman dengan GDAL, SQL, atau
-Python tidak diperlukan: Bab 0 dimulai dengan satu perintah dan satu file. Bab itu juga berisi 166 kasus sehari-hari, yang dapat
+Python tidak diperlukan: Bab 0 dimulai dengan satu perintah dan satu file. Bab itu juga berisi 172 kasus sehari-hari, yang dapat
 dipakai sebagai koleksi oleh pembaca yang sudah mengenal GDAL. Setiap bab melanjutkan pertanyaan dari bab sebelumnya, tetapi
 memiliki datanya sendiri, sehingga Anda dapat mulai dari bab mana pun.
 

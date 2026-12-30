@@ -20,7 +20,7 @@ legenda di bab terakhir.
 **Untuk siapa.** Pemula, dan orang yang sudah memakai GDAL dan ingin memakainya untuk lebih banyak hal. Anda memerlukan
 komputer tempat Anda dapat memasang perangkat lunak dan membuka terminal. Pengalaman dengan GDAL, SQL, atau Python tidak
 diperlukan: [Bab 0](00-one-command-one-file.ipynb) dimulai dengan satu perintah dan satu file, dan berakhir dengan satu peta
-utuh dalam satu baris. Setelah itu ada 166 kasus sehari-hari, dengan raster, citra satelit, netCDF, HDF5, tabel, peta lama
+utuh dalam satu baris. Setelah itu ada 172 kasus sehari-hari, dengan raster, citra satelit, netCDF, HDF5, tabel, peta lama
 tanpa koordinat, dan file rusak. Pembaca yang sudah mengenal GDAL dapat memakai kasus-kasus ini sebagai koleksi, dan mulai
 dari Bab 1.
 

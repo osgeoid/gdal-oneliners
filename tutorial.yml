@@ -29,8 +29,8 @@ chapters:
       en: "One command, one file"
       id: "Satu perintah, satu file"
     summary:
-      en: "For beginners: an introduction that goes from one command to a map of Lake Toba in one line, and then 166 everyday cases, from tables and satellite images to an old map without coordinates and damaged files"
-      id: "Untuk pemula: pengantar dari satu perintah sampai peta Danau Toba dalam satu baris, lalu 166 kasus sehari-hari, dari tabel dan citra satelit sampai peta lama tanpa koordinat dan file rusak"
+      en: "For beginners: an introduction that goes from one command to a map of Lake Toba in one line, and then 172 everyday cases, from tables and satellite images to an old map without coordinates and damaged files"
+      id: "Untuk pemula: pengantar dari satu perintah sampai peta Danau Toba dalam satu baris, lalu 172 kasus sehari-hari, dari tabel dan citra satelit sampai peta lama tanpa koordinat dan file rusak"
 
   - slug: 01-other-side-of-the-earth
     part:

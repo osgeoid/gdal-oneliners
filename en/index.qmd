@@ -20,7 +20,7 @@ and legend in the last chapter.
 **Who it is for.** Beginners, and people who already use GDAL and want to do more with it. You need a computer on which
 you can install software and open a terminal. No experience with GDAL, SQL or Python is needed:
 [Chapter 0](00-one-command-one-file.ipynb) starts with one command and one file, and ends with a whole map in one line.
-After that come 166 everyday cases, with rasters, satellite images, netCDF, HDF5, tables, an old map without coordinates,
+After that come 172 everyday cases, with rasters, satellite images, netCDF, HDF5, tables, an old map without coordinates,
 and damaged files. Readers who know GDAL can use these cases as a collection, and begin with Chapter 1.
 
 ## What this tutorial is, and is not
